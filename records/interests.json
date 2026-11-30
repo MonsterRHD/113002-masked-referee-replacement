@@ -1,0 +1,28 @@
+[
+  {
+    "id": "auth-1",
+    "paper": "draft-m",
+    "revision": "a1",
+    "authors": [
+      "p1"
+    ],
+    "at": 10
+  },
+  {
+    "id": "auth-2",
+    "paper": "draft-m",
+    "revision": "a2",
+    "authors": [
+      "p1",
+      "p6"
+    ],
+    "at": 34
+  },
+  {
+    "id": "relationship",
+    "person": "h8",
+    "author": "p6",
+    "kind": "recent-collaboration",
+    "valid_until": 60
+  }
+]

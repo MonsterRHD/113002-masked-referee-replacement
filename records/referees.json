@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r-a",
+    "person": "h8",
+    "institution": "unit-a",
+    "subject": "a-84",
+    "topics": [
+      "figures"
+    ]
+  },
+  {
+    "id": "r-alias",
+    "person": "h8",
+    "institution": "unit-b",
+    "subject": "b-45",
+    "topics": [
+      "figures"
+    ]
+  },
+  {
+    "id": "r-b",
+    "person": "h9",
+    "institution": "unit-c",
+    "subject": "c-28",
+    "topics": [
+      "figures"
+    ]
+  },
+  {
+    "id": "r-c",
+    "person": "h11",
+    "institution": "unit-d",
+    "subject": "d-91",
+    "topics": [
+      "figures"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "round-m",
+    "paper": "draft-m",
+    "round": 1,
+    "slots": [
+      "image-a",
+      "image-b"
+    ],
+    "topic": "figures"
+  },
+  {
+    "id": "seat-first",
+    "slot": "image-a",
+    "person": "h8",
+    "accepted_at": 20,
+    "author_revision": "a1"
+  },
+  {
+    "id": "prior-opinion",
+    "slot": "image-a",
+    "person": "h8",
+    "received_at": 30,
+    "text_ref": "review-9"
+  },
+  {
+    "id": "seat-other",
+    "slot": "image-b",
+    "person": "h9",
+    "accepted_at": 22,
+    "author_revision": "a1"
+  }
+]
